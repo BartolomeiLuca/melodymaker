@@ -90,7 +90,7 @@ function startAudio(){
   audioOn=true;
   masterGain=audioCtx.createGain();masterGain.gain.value=0;
   masterGain.connect(audioCtx.destination);
-  masterGain.gain.linearRampToValueAtTime(1.6,audioCtx.currentTime+3);
+  masterGain.gain.linearRampToValueAtTime(2.4,audioCtx.currentTime+3);
   schedMelody();schedPad();schedDrone();
   function rotateScale(){if(!audioOn)return;currentScale=(currentScale+1)%SCALES.length;scaleTimer=setTimeout(rotateScale,(25000+Math.random()*15000));}
   scaleTimer=setTimeout(rotateScale,25000+Math.random()*15000);
